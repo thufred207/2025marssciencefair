@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>火星科展動畫圖鑑</title>
+<meta name="claude:search" content="Illustrated guide in Traditional Chinese to the 38 science-fair projects of the 2025 Mars mission competition. Each project lists its school and team members, with a short plain-language summary and its own small looping animation of the science. Readers browse seven themes, and search by title, school or member. Salmon Mars sky with a blue sunset.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3b083,#2c0f10);--alt:light-dark(#e79566,#3b1614);--ink:light-dark(#3a1110,#ffe9da);--card:light-dark(#fff6ef,#4a1e1a);--soft:light-dark(#6b2f22,#f0c3a8);--blue:light-dark(#0d5c80,#9bdcf8);--line:light-dark(#d98a5c,#74362b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:900;text-wrap:balance}
+a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.a{transform-box:fill-box;transform-origin:center}
+.scene:not(.run) .a,.still .a{animation-play-state:paused!important}
+@keyframes go{0%{translate:0 0;opacity:0}12%,80%{opacity:1}100%{translate:var(--x) var(--y);opacity:0}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:var(--x) var(--y)}}
+@keyframes spin{to{rotate:360deg}}@keyframes back{to{rotate:-360deg}}
+@keyframes rock{0%,100%{rotate:calc(var(--r)*-1)}50%{rotate:var(--r)}}
+@keyframes pulse{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes ring{0%{scale:.2;opacity:1}100%{scale:1;opacity:0}}
+@keyframes grow{0%{scale:var(--s,.3)}70%,100%{scale:1}}
+@keyframes draw{0%{stroke-dashoffset:100}75%,100%{stroke-dashoffset:0}}
+@keyframes blind{0%,15%{scale:1 .15}45%,75%{scale:1 1}100%{scale:1 .15}}
+@keyframes dust{0%{opacity:0}50%{opacity:.95}72%,100%{opacity:0}}
+@keyframes sweep{0%,48%{translate:0 0}75%{translate:190px 0}100%{translate:0 0}}
+@keyframes tumble{0%{translate:0 -125px;rotate:-250deg}30%{translate:0 0;rotate:-110deg}42%{translate:0 -28px;rotate:-60deg}54%{translate:0 0;rotate:24deg}64%{rotate:-14deg}74%{rotate:7deg}84%,100%{rotate:0deg;translate:0 0}}
+@keyframes slideL{0%{translate:0 0}70%,92%{translate:200px 0}100%{translate:200px 0;opacity:0}}
+@keyframes slideS{0%{translate:0 0}45%,92%{translate:105px 0}100%{translate:105px 0;opacity:0}}
+@keyframes heal{0%,15%{opacity:.85}75%,100%{opacity:.05}}
+@keyframes ap0{0%{opacity:0}5%,94%{opacity:1}100%{opacity:0}}
+@keyframes ap1{0%,15%{opacity:0}20%,94%{opacity:1}100%{opacity:0}}
+@keyframes ap2{0%,30%{opacity:0}35%,94%{opacity:1}100%{opacity:0}}
+@keyframes ap3{0%,45%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}
+@keyframes ap4{0%,60%{opacity:0}65%,94%{opacity:1}100%{opacity:0}}
+</style></head><body>
+<style>
+.hero{position:relative;background:#e58d5e;color:#3a1110;overflow:hidden;min-height:min(620px,92vh);display:flex}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;width:100%;margin-block:0;padding-block:clamp(24px,5vw,64px)}
+.hero h1{font-size:clamp(36px,6vw,52px)}
+.hero p{max-width:27em;margin:14px 0 0;font-size:17px;font-weight:500}
+.hero small{display:block;font-size:14px;margin-top:10px;max-width:30em}
+</style>
+<header class="hero scene run">
+<svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eb9a68"/><stop offset="1" stop-color="#f8c9a0"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#f2fcff"/><stop offset=".22" stop-color="#b5e4f8"/><stop offset="1" stop-color="#9fd4ea" stop-opacity="0"/></radialGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v620H0z"/>
+<circle class="a" cx="820" cy="350" r="270" fill="url(#halo)" style="animation:bob 14s ease-in-out infinite;--x:0px;--y:26px"/>
+<circle class="a" cx="820" cy="350" r="24" fill="#fff" style="animation:bob 14s ease-in-out infinite;--x:0px;--y:26px"/>
+<path fill="#d98457" d="M0 430C120 380 210 372 300 408S520 440 640 402 880 390 990 372s150 20 210 34v214H0z"/>
+<path fill="#bd5c37" d="M0 476c180-50 330-16 480-6s300-46 460-26 190 30 260 14v162H0z"/>
+<g><path fill="#8c3a26" d="M905 506h220v12H905z"/><path fill="#fbe3d0" d="M920 506a72 72 0 0 1 144 0z"/><path fill="#8fd0ec" d="M936 506a56 56 0 0 1 112 0z"/><path fill="#dff5fd" d="M950 490a44 44 0 0 1 30-34l5 9a36 36 0 0 0-24 25z"/><path fill="#4f8d45" d="M972 506q-4-24-18-28 22-2 22 18 2-30 20-34-8 16-10 44zM1010 506q-2-20-12-24 17 0 16 14 4-16 16-18-8 12-10 28z"/><path fill="#fbe3d0" d="M1064 478h48v28h-48z"/><path fill="#6b2a20" d="M1082 484h16v22h-16z"/></g>
+<path fill="#8f3a25" d="M0 548c220-52 420-26 620-18s380-24 580 6v84H0z"/>
+<g class="a" style="animation:bob 26s ease-in-out infinite;--x:190px;--y:0px"><path fill="#5d2119" d="M512 548h150v7H512z" opacity=".6"/><path fill="#fff2e6" d="M530 500h104v26H530z"/><path fill="#d9b49c" d="M530 516h104v10H530z"/><path fill="#21567a" d="M518 490h78l-6 10h-78z"/><path stroke="#fff2e6" stroke-width="7" d="M616 502v-46"/><path fill="#fff2e6" d="M602 440h34v20h-34z"/><circle cx="628" cy="450" r="6" fill="#21567a"/>
+<g fill="#3a1110"><circle cx="544" cy="536" r="15"/><circle cx="584" cy="536" r="15"/><circle cx="624" cy="536" r="15"/></g><g fill="#e8b48e"><circle cx="544" cy="536" r="5"/><circle cx="584" cy="536" r="5"/><circle cx="624" cy="536" r="5"/></g></g>
+<path fill="#5d2119" d="M0 596c260-34 520-10 760-14s330 4 440-8v46H0z"/>
+<g fill="#fbe0c8"><circle class="a" cx="90" cy="420" r="3" style="animation:go 9s linear infinite;--x:420px;--y:-30px"/><circle class="a" cx="420" cy="470" r="2.5" style="animation:go 11s linear -4s infinite;--x:460px;--y:-50px"/><circle class="a" cx="240" cy="390" r="2" style="animation:go 8s linear -6s infinite;--x:380px;--y:20px"/></g>
+</svg>
+<div class="in"><h1>火星科展動畫圖鑑</h1><p>38 組高中與大學隊伍，替火星生活想的 38 個辦法。每件作品配一張會動的小圖，看懂背後的科學。</p><small>火星的黃昏真的是藍色的：細塵讓太陽周圍的藍光更集中。</small></div>
+</header>
+
+<style>
+.bar{background:#5d2119;color:#ffe9da;padding-block:14px}
+.bar .in{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.bar input{font:inherit;min-height:44px;border-radius:8px;border:1px solid #b56a50;background:#431512;color:#ffe9da;padding:0 14px}
+.bar input{flex:1 1 200px}.bar input::placeholder{color:#e0ae97}
+nav{overflow-x:auto;display:flex;gap:4px;flex:1 0 100%}
+nav a{flex:none;padding:9px 12px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+#count{font-size:14px}
+</style>
+<div class="bar"><div class="in">
+<nav id="nav" aria-label="主題"></nav>
+<input id="q" type="search" placeholder="搜尋題目、學校、隊員或關鍵字" aria-label="搜尋作品">
+<span id="count" role="status"></span>
+</div></div>
+
+<style>
+section{padding-block:clamp(32px,5vw,60px)}section:nth-child(even){background:var(--alt)}
+section h2{font-size:clamp(27px,4vw,38px)}section .lead{margin:8px 0 22px;max-width:40em}
+.grid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+article{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+article>svg{display:block;width:100%;height:auto;flex:none}
+article text{font:700 13px "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#3a1110}article text.l{fill:#fff1e6}
+.tx{padding:16px 18px 20px}.tx h3{font-size:20px}.who{font-size:14px;color:var(--soft);margin:0 0 4px}
+.tx p{margin:8px 0 0}.tx .team{font-size:15px;font-weight:500}.ph{display:inline-block;margin-top:6px;padding:9px 0;font-weight:700;font-size:15px}.look{font-size:15px;color:var(--blue);font-weight:500}.note{font-size:14px;color:var(--soft)}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:640px) and (max-width:999px){.w2{grid-column:span 2}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}article{grid-column:span 2}.w3{grid-column:span 3}}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.pics button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:8px;overflow:hidden}.pics button:nth-child(odd):last-child,.pics button:first-child:nth-last-child(3){grid-column:span 2}.pics button:nth-child(3){grid-column:auto!important}
+.pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+dialog{border:0;padding:0;background:#2c0f10;color:#ffe9da;border-radius:12px;width:min(1200px,94vw);max-width:none}dialog::backdrop{background:#1a0708d9}dialog img{display:block;width:100%;max-height:78vh;object-fit:contain}dialog div{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 16px}dialog button{font:inherit;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:#aee0f5;color:#0c2f40;font-weight:700;flex:none}
+#none{padding-block:60px;font-size:18px}
+footer{background:#431512;color:#ffe9da;padding-block:36px;font-size:15px}footer p{max-width:46em;margin:0 0 10px}
+</style>
+<main id="main"></main>
+<p id="none" class="in" hidden>找不到符合的作品，換個關鍵字試試。</p>
+<dialog id="big" aria-label="放大照片"><img id="big-i" alt=""><div><span id="big-t"></span><button id="big-x" type="button">關閉</button></div></dialog>
+<footer><div class="in"><p>這是非官方的科普重製版。作品構想屬於各參賽隊伍，摘要經過改寫，動畫是示意圖，沒有按比例繪製，也不是實驗紀錄。</p><p>原始摘要請看<a href="https://missionmars.thu.edu.tw/front/ID3/2025award/2025_science_fa/pages.php?ID=dGh1X21pc3Npb25tYXJzJjIwMjVfc2NpZW5jZV9mYQ==&amp;lang=zh-tw">東海大學火星任務競賽官網</a>。競賽由東海大學與國立自然科學博物館主辦。</p></div></footer>
+
+<script>
+{
+const D='#3a1413',R='#b4472a',S='#d98a55',B='#4fa9d2',L='#bfe7f7',W='#fff6ee',Y='#ffd06a',V='#4f8d45',N='#8c3a26';
+const an=(n,d,dl=0,x='',e='linear')=>`class="a" style="animation:${n} ${d}s ${e} ${-dl}s infinite;${x}"`;
+const go=(x,y,d,dl)=>an('go',d,dl,`--x:${x}px;--y:${y}px`);
+const bob=(x,y,d,dl=0)=>an('bob',d,dl,`--x:${x}px;--y:${y}px`,'ease-in-out');
+const rock=(r,d,o='50% 100%')=>an('rock',d,0,`--r:${r}deg;transform-origin:${o}`,'ease-in-out');
+const ap=(i,d=8)=>an('ap'+i,d,d*.8);
+const n=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
+const c=(x,y,r,f,a='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${a}/>`;
+const r=(x,y,w,h,f,a='',q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${q}" ${a}/>`;
+const p=(d,f,a='')=>`<path d="${d}" fill="${f}" ${a}/>`;
+const s=(d,k,w=3,a='')=>`<path d="${d}" fill="none" stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${a}/>`;
+const t=(x,y,w,l='',m='middle')=>`<text x="${x}" y="${y}" text-anchor="${m}" class="${l}">${w}</text>`;
+const land=(y=160,f=N)=>p(`M0 ${y}Q80 ${y-14} 160 ${y}T320 ${y-4}V200H0z`,f);
+const plant=(x,y,k=1,f=V,a='')=>`<g transform="translate(${x} ${y}) scale(${k})"><g ${a||rock(4,4)}>${s('M0 0V-42',f,4)}${p('M0-14Q-24-16-28-36-4-36 0-14zM0-22Q24-24 28-44 4-44 0-22zM0-38Q-12-46-8-62 8-54 0-38z',f)}</g></g>`;
+const sun=(x,y,q=18)=>c(x,y,q+8,'#fff3d0','opacity=".5"')+c(x,y,q,'#fffaf0');
+const flame=(x,y)=>`<g ${an('pulse',.9,x%7/8)}>${p(`M${x} ${y}q-12-10-2-26 2 8 8 10 2-8-1-14 16 14 5 30z`,'#ff8a3c')}</g>`;
+const move=(path,d,b=0,rot='')=>`<animateMotion dur="${d}s" begin="${-b}s" repeatCount="indefinite" path="${path}" ${rot}/>`;
+const drop=(x,y,f=B)=>`M${x} ${y-8}q8 10 0 14q-8-4 0-14z`;
+const bricks=(x,y,f)=>n(5,i=>`<g ${ap(i)}>${n(3,j=>r(x+j*34+(i%2?-10:0),y-i*15,32,13,j%2?f:N,'',2))}</g>`);
+
+/* 每張小圖：[背景色, 內容] */
+const SC={
+HG1:['#4a2030',()=>n(14,i=>c(i*53%310+5,i*37%80+8,1.2,W))+land(158)+p('M50 160a110 118 0 0 1 220 0z',L,'opacity=".32"')+s('M50 160a110 118 0 0 1 220 0',L,4)+r(110,146,100,14,D)+n(3,i=>`<circle cx="160" cy="108" r="66" fill="none" stroke="${Y}" stroke-width="3" ${an('ring',3,i)}/>`)+`<g ${bob(0,-5,1)}>${c(160,104,9,'#f2c3a0')}${p('M149 146l3-30h16l3 30z','#e4572e')}${s('M168 120l10-10',W,4)}${c(180,107,4,W)}</g>`+n(6,i=>`<g ${bob(0,-4,.9,i*.17)}>${c(88+i*29,168,7,D)}</g>`)+r(64,120,15,40,'#6fae5a','',5)+n(3,i=>c(71,154,2.5,W,go(0,-30,2,i*.7)))+t(160,190,'罩內 80% 氮＋20% 氧','l')+t(160,26,'外面空氣稀薄，聲音很弱','l')],
+HG2:['#f3b083',()=>land(168)+p('M28 160l12-46 44-8 26 20 6 34z',L)+p('M40 114l44-8 26 20-40 8z',W)+n(7,i=>c(56+i*8,108,4,W,go(110+i*6,-55-i*3,4,i*.57)))+`<g ${bob(6,-4,5)}>${c(222,56,20,W)}${c(246,48,25,W)}${c(268,60,18,W)}${r(214,56,64,20,W,'',10)}</g>`+n(6,i=>p(`M${214+i*11} 84l4 4-4 4-4-4z`,L,go(-90,56,4.4,i*.7)))+`<g ${an('pulse',2.4)}>${p('M160 112q20 26 0 36q-20-10 0-36z',B)}</g>`+t(70,184,'冰','l')+t(244,30,'水蒸氣')+t(160,184,'液態水留不住','l')],
+HG3:['#f0a878',()=>land(164)+s('M96 162l18-44M226 162l-14-44',D,5)+p('M70 128L104 74h150l-26 54z','#1f5a82')+s('M112 128l28-54M150 128l24-54M190 128l22-54M88 101h154',L,1.5)+`<g ${an('dust',9,4)}>${p('M70 128L104 74h150l-26 54z',S)}</g>`+r(20,42,30,18,D,'',4)+c(48,51,6,L)+p('M52 51L104 74 70 128z',Y,'opacity=".3"')+`<g ${an('sweep',9,4,'','ease-in-out')}>${r(26,142,40,16,W,'',4)}${s('M62 142l12-28',D,3)}${r(68,106,18,8,'#e4572e','',3)}${c(35,161,7,D)}${c(57,161,7,D)}</g>`+t(36,34,'相機')+t(196,192,'太髒 → 派車清掃','l')],
+HG4:['#eaa273',()=>r(0,140,320,60,N)+p('M58 140a102 104 0 0 1 204 0z',L,'opacity=".75"')+s('M58 140a102 104 0 0 1 204 0M160 36v12',W,4)+r(110,64,100,8,D,'',3)+`<g ${an('pulse',3)}>${p('M112 72h96l24 66H88z','#ff9ce0','opacity=".45"')}</g>`+plant(116,140,.9)+plant(160,140,1.1)+plant(206,140,.9)+n(5,i=>c(112+i*24,100,4,W,go(8,-34,3,i*.6)))+p('M92 172l22-10 60 4 40-6 18 14-26 14H112z',L)+s('M78 172V126',W,6)+n(3,i=>c(78,168,3,B,go(0,-42,2,i*.66)))+t(160,184,'地下冰')+t(276,60,'O₂ 累積')],
+HG5:['#fbe5d3',()=>r(24,54,190,88,W,`stroke="${D}" stroke-width="3"`,6)+r(26,56,92,84,'#f1c3a0')+r(122,56,90,84,L)+s('M120 54v88',D,5,'stroke-dasharray="3 7"')+`<g ${bob(16,0,4)}>${r(30,56,10,84,D)}${s('M8 98h22',D,7)}</g>`+n(7,i=>c(62+i%3*14,68+i*10,4,B,go(110,(i-3)*3,3.6,i*.5)))+n(6,i=>c(66,70+i*11,5,'#c8321f',bob(38,0,2.4,i*.4)))+plant(268,150,1.1)+r(238,150,60,18,N,'',4)+s('M214 128q24 0 24 24',B,4)+t(76,46,'含鹽毒水')+t(168,46,'淨水')+t(120,166,'半透膜')],
+HG6:['#fbd9c6',()=>n(12,i=>{const a=i*Math.PI/6;return c(160+Math.cos(a)*34,98+Math.sin(a)*34,5,'#2362a8',go(Math.cos(a)*76,Math.sin(a)*52,6,i*1.7%6))})+c(160,98,48,'#7cc4e6','opacity=".55"')+s('M160 50a48 48 0 1 0 .1 0',B,4)+s('M124 82q18-16 36 0t36 0M118 102q21-16 42 0t42 0M126 122q17-16 34 0t34 0',W,3)+n(8,i=>c(134+i%4*17,92+(i>3)*20,4,Y,an('pulse',3,i*.3)))+t(160,24,'海藻酸鈉小球')+t(160,190,'藥物從網格縫隙慢慢滲出')],
+HG7:['#2c1020',()=>n(20,i=>c(i*67%316,i*43%196,1.2,W))+c(160,100,36,'#c55a34')+p('M128 88q26-12 48 0t18 16q-30-8-68 0z','#e08a5b')+p('M140 124q22-8 44 0-20 16-44 0z','#8c3a26')+n(6,i=>`<g transform="rotate(${i*30} 160 100)">${s('M66 100a94 30 0 1 0 188 0a94 30 0 1 0-188 0',L,1,'opacity=".45"')}${n(6,j=>`<g>${r(-3,-3,6,6,W)}${r(-9,-2,5,4,B)}${r(4,-2,5,4,B)}${move('M66 100a94 30 0 1 0 188 0a94 30 0 1 0-188 0',18,j*3+i*.5)}</g>`)}</g>`)+t(10,192,'6 條軌道 × 6 顆衛星','l','start')],
+HG8:['#5a2219',()=>r(20,24,280,140,S)+p('M20 60q60-26 110 0t170-10V24H20z','#e5a273')+p('M40 116q50-20 90 6t60 18q-80 14-150-24z','#b9633c')+n(5,i=>s(`M${20+i*70} 24v140M20 ${24+i*35}h280`,W,.8,'opacity=".5"'))+`<g ${an('spin',5)}>${s('M222 135m-22 0a22 22 0 0 1 22-22M222 135m22 0a22 22 0 0 1-22 22M222 135m0-12a12 12 0 0 1 12 12M222 135m0 12a12 12 0 0 1-12-12',W,5)}</g>`+n(5,i=>c(200+i*10,128+i%2*12,2.5,W,go(26,-14,2,i*.4)))+`<g ${an('pulse',3)}>${r(190,80,18,12,L,`stroke="${W}" stroke-width="2"`)}</g>`+t(128,90,'北緯 10–20°')+t(140,140,'沙塵暴熱區')+t(160,186,'火星地圖：避開漩渦，選亮點','l')],
+HG9:['#f7c39c',()=>p('M0 110q80-10 160 0t160 0v30H0z','#f2c8ac')+r(0,136,320,30,'#e39a86')+r(0,164,320,36,'#c96f63')+n(4,i=>`<ellipse cx="${60+i*52}" cy="126" rx="20" ry="10" fill="#e0301e" ${an('heal',6,1)}/>`)+`<g ${an('sweep',6,1,'','ease-in-out')}>${r(20,92,74,14,W,'',7)}</g>`+n(5,i=>s(`M${60+i*40} 24l12 40`,'#8e5bd0',3,go(8,24,2,i*.4)))+`<g transform="translate(282 104)">${s('M0 0v-46',V,4)}<g ${rock(6,4,'50% 50%')}>${n(10,i=>`<ellipse cx="0" cy="-66" rx="5" ry="12" fill="${Y}" transform="rotate(${i*36} 0 -52)"/>`)}${c(0,-52,9,N)}</g></g>`+t(120,16,'紫外線與輻射')+t(160,188,'舒緩後，泛紅指數下降','l')],
+HG10:['#f3b68c',()=>r(60,86,200,92,'#3f5968','',8)+r(52,78,216,12,W,'',4)+plant(112,78,.95)+plant(160,78,1.05)+plant(208,78,.95)+n(3,i=>`<g ${rock(4,3+i*.4,'50% 0%')}>${s(`M${112+i*48} 88q-14 22-6 48M${112+i*48} 88q2 26 0 56M${112+i*48} 88q14 20 8 44`,W,2.5)}</g>`)+n(14,i=>c(80+i*12,168,2.6,L,go((i%3-1)*14,-58,2.4,i*.37)))+n(4,i=>r(84+i*48,168,8,10,D))+t(160,196,'噴霧直接餵根，不用土')],
+HG11:['#e9a273',()=>r(130,22,130,138,L,`stroke="${W}" stroke-width="8"`)+sun(44,44)+n(6,i=>s(`M${70+i*7} ${50+i*9}l22 10`,'#8e5bd0',3,go(58,26,1.8,i*.3)))+`<g class="a" style="animation:blind 7s ease-in-out -4s infinite;transform-origin:50% 0">${r(134,26,122,130,'#a82a22')}${n(5,i=>s(`M${146+i*24} 28v126`,'#7a1a17',3))}</g>`+r(122,16,146,10,D,'',4)+r(282,70,20,86,W,'',4)+`<g class="a" style="animation:blind 7s ease-in-out -4s infinite;transform-origin:50% 100%">${r(285,73,14,80,'#8e5bd0')}</g>`+t(292,62,'UV')+c(110,120,9,D)+c(110,120,4,Y,an('pulse',1.4))+t(76,146,'感測器')+t(160,190,'UV 一高，窗簾自動放下')],
+HG12:['#f7d3b8',()=>s('M40 164V44q0-12 12-12h176q12 0 12 12v24',D,3)+r(40,112,120,44,N,'',4)+n(9,i=>p(`M${52+i%5*22} ${124+(i>4)*16}l6-4 6 4-6 6z`,L))+flame(64,190)+flame(100,190)+flame(136,190)+n(8,i=>c(56+i*12,108,4.5,W,go(96,-58,3.6,i*.45)))+`<g transform="rotate(24 214 62)">${r(170,58,88,9,B,'',3)}</g>`+n(4,i=>p(drop(248,86),B,go(0,62,1.8,i*.45)))+p('M222 140h52l-7 40h-38z',W,`stroke="${D}" stroke-width="3"`)+r(230,162,36,15,B)+t(100,104,'加熱含冰土')+t(262,40,'冷凝片')],
+HG13:['#f3b68c',()=>land(172)+r(40,160,200,8,D)+n(5,i=>r(74,148-i*13,130,12,i%2?S:'#c46a40',ap(i),6))+`<g ${bob(120,0,1.8)}>${r(66,40,24,26,W,'',4)}${p('M68 66h20l-6 18h-8z',D)}</g>`+s('M40 44h206',D,5)+`<g ${rock(6,4)}>${p('M256 138q-16-24 8-36t38 8 4 34-46-6z','#d6a55c')}${c(276,118,2.5,N)}${c(288,130,2.5,N)}${c(270,134,2.5,N)}</g>`+t(278,164,'澱粉當膠')+t(140,192,'一層一層擠出來','l')],
+HG14:['#f6cba8',()=>`<circle cx="160" cy="104" r="66" fill="none" stroke="${R}" stroke-width="4" stroke-dasharray="4 9"/>`+n(3,i=>`<circle r="6" fill="#e4572e">${move('M160 38a66 66 0 1 1-.1 0',9,i*3)}</circle>`)+c(160,40,30,W)+c(100,138,30,W)+c(220,138,30,W)+r(147,36,26,24,'#a9714a','',4)+p('M150 36q-6-14 10-14t10 14z',R)+p('M208 126h24v24h-24z','#f0dcc4')+s('M208 134h24M208 142h24M216 126v24M224 126v24',S,1.5)+p('M80 146h40v10H80z',N)+plant(100,147,.45)+t(160,86,'香菇太空包')+t(252,184,'菌絲紗布')+t(68,184,'養土')],
+HG15:['#fbe0cb',()=>p('M34 40h120v104q0 22-22 22H56q-22 0-22-22z',W,`stroke="${D}" stroke-width="4"`)+p('M37 72h114v72q0 19-19 19H56q-19 0-19-19z','#f4cf8e')+n(5,i=>s(['M94 158V84','M94 138q-22-6-34-34','M94 126q24-8 38-36','M94 108q-16-4-22-22','M94 148q26-2 44-22'][i],'#fffaf0',5,`pathLength="100" stroke-dasharray="100" ${an('draw',6,4.6-i*.25)}`))+n(4,i=>c(52+i*26,158,3,W,go(0,-70,3,i*.75)))+s('M172 104h34m-10-9l10 9-10 9',D,4)+`<g ${bob(0,-5,3)}>${p('M224 92q0-28 38-28t38 28z','#d58a3e')}${r(222,94,80,8,V,'',4)}${r(224,102,76,13,'#8a4a33','',6)}${r(226,115,72,12,'#d58a3e','',6)}</g>`+t(94,30,'菌絲快速生長')+t(262,154,'變成蛋白質食物')],
+UG1:['#f3b68c',()=>n(4,i=>{const x=56+i*70;return`<g ${ap(i)}>${p(`M${x-35} 122L${x} 56l35 66z`,i%2?'#e4572e':B,'opacity=".75"')}${c(x-35,122,9,W)}${c(x+35,122,9,W)}${c(x,56,9,W)}${c(x,100,14,D)}${t(x,105,i%2?'Al':'Si','l')}</g>`})+t(160,34,'白球是氧，把四面體串起來')+land(166)+t(160,190,'常溫就能硬化成網狀建材','l')],
+UG2:['#efa677',()=>land(168)+n(4,i=>s(`M${70+i*60} 40v16`,W,2,go(0,-26,1.6,i*.4)))+`<g ${an('tumble',6,5.4,'','ease-in')}>${p('M160 78q14 4 32 34 14 28-4 44-28 12-56 0-18-16-4-44 18-30 32-34z',W,`stroke="${D}" stroke-width="3"`)}${s('M160 78q-10 34 0 82M128 112q32 14 64 0',L,3)}${p('M160 92l9 14h-18z','#e4572e')}</g>`+t(160,192,'怎麼丟，箭頭最後都朝上','l')],
+UG3:['#5a2432',()=>p('M106 100q0-54 54-54t54 54z','#e3a154',an('grow',5,3.6,'--s:1 .45;transform-origin:50% 100%'))+p('M98 98h124l-12 30H110z','#9fb0b8')+n(5,i=>`<ellipse cx="${112+i*24}" cy="148" rx="13" ry="7" fill="none" stroke="#e88a4a" stroke-width="5"/>`)+n(4,i=>`<ellipse cx="160" cy="140" rx="${50+i*18}" ry="${16+i*8}" fill="none" stroke="${L}" stroke-width="2" ${an('pulse',1.6,i*.4)}/>`)+n(3,i=>s(`M${136+i*24} 42q-7-9 0-17`,W,3,go(0,-14,2.2,i*.7)))+t(160,192,'線圈變動磁場 → 模具自己發熱','l')],
+UG4:['#f3b083',()=>r(0,0,160,200,'#a9d6ea')+r(0,164,160,36,V)+r(160,164,160,36,N)+[80,240].map((x,k)=>`<g>${s(`M${x-8} 128l-8 36M${x+8} 128l8 36`,D,8)}${s(`M${x} 128V92`,'#e4572e',18)}${c(x,72,11,'#f2c3a0')}<g ${bob(0,18,2.4)}>${s(`M${x-10} 94L${x-22} 52M${x+10} 94L${x+22} 52`,'#f2c3a0',6)}${s(`M${x-56} 50h112`,D,4)}${n(k?3:1,i=>r(x-44-i*9,30,7,40,D,'',2)+r(x+37+i*9,30,7,40,D,'',2))}</g></g>`).join('')+t(80,186,'地球：1 份槓片','l')+t(240,186,'火星：要約 3 份','l')],
+UG5:['#eb9b6a',()=>land(170)+n(6,i=>c(130+i*12,170,10,'#f8ddc8',go((i-2.5)*24,8,2,i*.33)))+`<g ${bob(0,-46,7)}>${p('M144 142V84q0-34 16-46 16 12 16 46v58z',W)}${p('M144 118l-16 26h16zM176 118l16 26h-16z',R)}${c(160,84,8,B)}<g ${an('pulse',.5)}>${p('M150 142h20l-10 40z',Y)}</g>${p('M154 142h12l-6 22z','#ff7a2e')}</g>`+n(4,i=>p(`M${36+i*14} 150l7-9 7 9-7 7z`,W,go(76-i*10,-34,4,i)))+t(58,180,'火星鹽類','l')+t(248,90,'提供氧化劑')],
+UG6:['#dd8d5d',()=>r(0,150,320,50,N)+r(0,142,320,8,'#6e7b80')+n(9,i=>r(8+i*36,150,20,9,D))+`<g ${bob(150,0,9)}>${p('M20 82h118q18 0 26 34v14H20z',W)}${r(34,92,24,16,B,'',3)}${r(68,92,24,16,B,'',3)}${p('M104 92h30q10 0 14 16h-44z',B)}${n(3,i=>`<g ${an('spin',2)}>${c(48+i*42,132,11,D)}${s(`M${48+i*42} 123v18`,S,2.5)}</g>`)}</g>`+n(26,i=>c(i*47%320-30,i*29%110+18,1.8+i%3,'#fbd9b8',go(70,34,3.2,i*.29)))+n(14,i=>c(12+i*23,141,3.2,R,an('pulse',3,i*.4)))+t(160,186,'細塵帶靜電，專卡軌道縫','l')],
+UG7:['#cfe9f3',()=>r(238,30,16,136,'#8b9aa1')+n(9,i=>c(236,40+i*14,8,R,an('heal',5,i*.35)))+p('M20 88h56l26 10v12l-26 10H20z',D)+s('M20 104H4',D,9)+n(9,i=>r(104,99+i%3*4,8,5,W,go(124,(i%5-2)*18,1.1,i*.13),2))+n(3,i=>`<circle cx="234" cy="${66+i*34}" r="22" fill="none" stroke="${W}" stroke-width="4" ${an('ring',1.1,i*.36)}/>`)+n(4,i=>c(228,60+i*22,3,R,go(-36,40,1.8,i*.45)))+t(62,76,'乾冰粒')+t(150,190,'急凍＋瞬間變氣體，把髒污炸開')],
+UG8:['#f0a878',()=>r(0,66,320,22,'#c9b1a2')+r(0,156,320,22,'#6a2c20')+n(32,i=>p(`M${i*10} 158l5-7 5 7z`,'#6a2c20'))+[[36,'slideL','#5b8fa8'],[122,'slideS','#e4572e']].map(([y,k,f])=>`<g ${an(k,5,3.6,'','ease-out')}>${r(18,y,62,18,f,'',6)}${p(`M32 ${y}l8-13h22l8 13z`,W)}${c(34,y+20,9,D)}${c(66,y+20,9,D)}</g>`).join('')+t(306,28,'光滑路面：滑很遠','','end')+t(306,116,'粗糙路面：停得快','','end')],
+UG9:['#f2b388',()=>r(30,122,260,20,R)+r(30,142,260,34,'#94a3aa')+t(160,164,'機器外殼')+n(5,i=>s(`M${56+i*26} 24l0 18`,'#7d49c4',5,go(0,72,1.8,i*.36)))+n(5,i=>s(`M${56+i*26} 106l0 10`,'#7d49c4',4,go(-26,-40,1.8,i*.36+.5)))+n(4,i=>s(`M${206+i*22} 24v18`,Y,5,go(0,i%2?72:112,2,i*.5)))+t(104,16,'紫外線被擋下')+t(244,16,'可見光也少了')+t(160,137,'氧化鐵塗層','l')],
+UG10:['#eda071',()=>land(176)+[[90,0,3.6],[228,1,6.4]].map(([x,k,d])=>`<g ${an('go',d,1.6,'--x:0px;--y:96px')}><g ${rock(5,3,'50% 0%')}>${p(k?`M${x-58} 52q58-50 116 0q-58-12-116 0z`:`M${x-28} 56q0-46 28-46t28 46q-28-8-56 0z`,k?'#e4572e':W)}${s(k?`M${x-56} 52L${x} 92 ${x+56} 52M${x} 46v46`:`M${x-27} 56L${x} 92 ${x+27} 56M${x} 50v42`,D,1.6)}${r(x-10,90,20,15,D,'',4)}</g></g>`).join('')+n(6,i=>s(`M${170+i*24} 170v-12`,W,2,go(0,-50,2.4,i*.4)))+t(90,194,'深傘','l')+t(228,194,'淺傘：阻力較大','l')],
+UG11:['#f9dcc6',()=>p('M196 30h50v66h-50z',W,`stroke="${D}" stroke-width="3"`)+p('M92 92h150q-2 44-46 50v24h-62v-24q-38-8-42-50z',W,`stroke="${D}" stroke-width="3"`)+p('M108 100h118q-6 30-40 32h-34q-38-4-44-32z','#e9c7ae')+r(202,40,38,48,S)+n(16,i=>c(206,92+i%3*3,3,'#c46a40',go(-46-i%5*6,42,1.5,i*.1)))+n(6,i=>c(160,136,3.4,'#c46a40',go((i%3-1)*8,44,1.5,i*.25)))+s('M146 166v26M182 166v26',D,3)+t(222,22,'沙箱')+t(68,56,'不用一滴水')],
+UG12:['#a7d5e8',()=>p('M0 156L70 142 130 152 220 128 320 140V200H0z',W)+p('M0 172l80-12 70 8 90-24 80 10v46H0z',L)+`<g ${bob(14,-3,5)}>${r(98,84,84,30,'#e4572e','',8)}${r(108,92,26,12,L,'',4)}${[108,136,168].map((x,i)=>`<g ${rock(8,2.5+i*.3,'50% 0%')}>${s(`M${x} 112l-8 20 6 20`,D,6)}${p(`M${x-14} 150h26l-3 12-5-7-5 7-5-7-4 7z`,D)}</g>`).join('')}${s('M180 94l34-26 22 28',D,7)}${c(214,68,6,Y)}<g ${bob(0,12,1.4)}>${p('M230 96h12l-6 36z','#5e6d74')}${s('M230 104l12 5M231 113l9 5',W,2)}</g></g>`+n(5,i=>c(238,136,2.6,B,go((i-2)*12,-16,1,i*.2)))+t(130,28,'冰爪站穩，手臂往下鑽')],
+UG13:['#33203f',()=>r(0,116,320,84,'#5b2723')+n(12,i=>c(i*71%314+3,i*31%90+6,1.3,W))+r(142,30,36,146,'#c98a62','',18)+r(149,37,22,132,'#2a1a2e','',11)+n(6,i=>c(160,156,4,'#ff9a5c',go(0,-106,2.6,i*.43)))+n(5,i=>p(drop(i%2?152:168,56),L,go(0,96,3,i*.6)))+n(4,i=>s(`M${108+i*0} ${128+i*13}q12-6 28 0`,'#ff9a5c',3,go(8,0,2,i*.5)))+n(4,i=>s(`M184 ${44+i*13}q14-6 26 0`,L,3,go(18,-4,2,i*.5)))+t(252,60,'上端：放熱','l')+t(66,120,'下端：吸熱','l')+t(250,160,'只往一個方向','l')],
+UG14:['#f3b083',()=>land(174)+p('M16 172q28-60 60 0z',S)+n(7,i=>c(46+i*3,122,3,'#c46a40',go(68,24,2.2,i*.31)))+p('M70 34h40l-6 40H76z',W,`stroke="${D}" stroke-width="3"`)+r(77,50,26,20,B)+n(4,i=>p(drop(106,84),B,go(34,50,1.8,i*.45)))+bricks(176,156,S)+t(90,26,'滷水')+t(46,192,'沙','l')+t(222,192,'疊成火星磚','l')],
+UG15:['#5a2a2c',()=>`<g ${rock(8,4,'50% 50%')}>${s('M34 78l34-22',W,11)}${n(4,i=>c([28,36,64,72][i],[72,84,50,62][i],7,W))}</g>`+n(6,i=>c(66+i*3,82,2.6,W,go(56,34,2.4,i*.4)))+p('M28 150l16-28 22-4 14 32z',Y)+n(6,i=>c(74,132,2.8,Y,go(48,-10,2.4,i*.4)))+r(124,92,62,52,D,'',6)+r(132,100,46,28,'#ff8a3c',an('pulse',2),4)+t(155,84,'約 160°C','l')+s('M194 118h20m-8-7l8 7-8 7',W,3)+n(4,i=>r(228+(i%2?-7:5),144-i*17,58,15,i%2?'#e9cd9a':'#d4a95c',ap(i),3))+t(50,38,'骨粉','l')+t(50,172,'硫磺','l')+t(254,184,'不必高溫窯燒','l')],
+UG16:['#f6d2ba',()=>`<g ${an('spin',12)}><circle cx="160" cy="98" r="78" fill="none" stroke="${D}" stroke-width="7"/>${r(154,14,12,12,'#e4572e','',3)}${r(154,170,12,12,'#e4572e','',3)}<g ${an('back',7)}>${r(114,52,92,92,W,`stroke="${R}" stroke-width="6"`,10)}${r(121,96,78,41,'#cfe6ee')}${plant(160,96,.6,V,' ')}${s('M160 96q-10 20-30 14M160 96q4 22-12 32M160 96q12 14 28 6M160 96q8 24 26 28M160 96q-18 4-32-6',N,2.5)}</g></g>`+t(160,197,'不停翻轉，根找不到「下面」')],
+UG17:['#eda071',()=>r(0,122,320,78,N)+p('M18 166q50-18 110 0t30 20H20z','#7fb9c9')+n(5,i=>c(36+i*22,174,3,'#e4572e'))+s('M80 174V96',W,9)+n(4,i=>c(80,166,3.2,B,go(0,-66,2,i*.5)))+p('M52 96a28 32 0 0 1 56 0z',L)+s('M96 72q10-34 46-34h54q20 0 20 24v22',W,8)+n(7,i=>`<circle r="4" fill="${B}">${move('M80 84Q94 38 142 38h54q20 0 20 24v26',4,i*.57)}</circle>`)+p('M184 90h64v52h-64z',W,`stroke="${D}" stroke-width="3"`)+r(188,114,56,25,B)+n(2,i=>p(drop(216,96),B,go(0,20,1.2,i*.6)))+t(80,194,'地下鹵水','l')+t(216,164,'純水','l')+t(160,24,'低壓下很快沸騰成蒸氣')],
+UG18:['#f0a878',()=>r(0,164,320,36,N)+s('M46 112Q140 58 292 156',B,2.5,'stroke-dasharray="3 7"')+s('M46 112Q190 62 300 96',W,2.5,'stroke-dasharray="3 7"')+s('M24 164l8-28 8 28M32 136v-30M32 112l16-4',D,6)+c(32,94,10,'#f2c3a0')+p('M21 92q0-12 12-11 10 1 12 8z','#e4572e')+[['M46 112Q140 58 292 156',B],['M46 112Q190 62 300 96',W]].map(([d,f])=>`<g>${c(0,0,8,f)}${c(-3,-2,1.6,D)}${c(3,2,1.6,D)}${c(2,-4,1.3,D)}${move(d,2.4)}</g>`).join('')+`<g ${an('spin',2)}>${c(168,38,24,W)}${n(6,i=>c(168+Math.cos(i*1.05)*15,38+Math.sin(i*1.05)*15,3.4,N))}${c(174,42,5,'#6e7b80')}</g>`+t(236,34,'洞洞球＋鋼珠')+t(168,150,'地球：轉彎明顯')+t(160,188,'火星空氣薄，球路比較直','l')],
+UG19:['#f3b68c',()=>p('M160 96l22 72h-44z',D)+`<g ${rock(7,5,'50% 50%')}>${r(40,90,240,9,D,'',4)}${n(3,i=>`<g>${c(56+i*24,66,8,'#2f7fa8')}${r(48+i*24,74,16,16,'#2f7fa8','',5)}</g>`)}${n(3,i=>`<g>${c(216+i*24,66,8,'#c8321f')}${r(208+i*24,74,16,16,'#c8321f','',5)}</g>`)}</g>`+n(3,i=>p(drop(56+i*24,38),W,bob(0,-8,2,i*.3)))+n(3,i=>c(216+i*24,36-i*4,5+i*2,Y,bob(0,-8,2,i*.3)))+t(80,130,'平均分配')+t(240,130,'市場交換')+land(174)+t(160,192,'資源有限時，怎麼分才撐得久？','l')],
+UG20:['#fbe0cb',()=>p('M76 120q-8-66 84-66t84 66z','#f2cf98',an('grow',7,5,'--s:.9 .4;transform-origin:50% 100%'))+n(10,i=>c(98+i*13,110,4+i%3,'#fff7e6',`stroke="#d9a860" ${go((i-5)*2,-34,3.4,i*.34)}`))+p('M64 114h192q-6 60-60 62h-72q-54-2-60-62z',B)+p('M64 114h192l-1 12H65z',L)+t(160,156,'酵母放出 CO₂')+t(160,30,'氣泡把麵團撐大')],
+UG21:['#eda071',()=>land(182)+r(100,96,10,88,D)+`<g ${an('spin',1.6)}>${n(4,i=>p('M105 92q-22-22-8-72 26 14 14 70z',W,`transform="rotate(${i*90} 105 92)"`))}</g>`+c(105,92,10,'#e4572e')+n(9,i=>c(150,40+i*13,3,W,go(140,(i%3-1)*8,2.2,i*.25)))+t(240,28,'空氣密度約地球 2%')+t(224,170,'葉片要更大、轉更快')],
+UG22:['#eda071',()=>land(180)+`<g transform="rotate(22 160 110)">${r(60,104,210,10,'#1f5a82','',3)}${r(60,98,210,6,W)}${n(9,i=>c(72+i*18,92,4,R,go(116-i*4,0,3,i*.33)))}</g>`+n(12,i=>c(60+i*18,20+i%3*8,2.6,R,go(6,56+i*5,2.6,i*.21)))+n(5,i=>c(262,146,3.4,R,go(8+i*3,34,1.4,i*.28)))+t(78,142,'抗塵塗層')+t(104,192,'灰塵站不住，自己滑落','l')],
+UG23:['#fbe6d6',()=>[[80,'#ffe08a',V,1.35,'地球光線'],[240,'#7aa8f0','#2f5e36',.95,'模擬藍光']].map(([x,f,g,k,w])=>r(x-24,18,48,12,D,'',4)+`<g ${an('pulse',3.4)}>${p(`M${x-22} 30h44l32 128h-108z`,f,'opacity=".7"')}</g><g transform="translate(${x} 152)"><g ${an('grow',7,5,'--s:.35;transform-origin:50% 100%','ease-out')}>${n(5,i=>`<ellipse cx="0" cy="${-26*k}" rx="${11*k}" ry="${26*k}" fill="${g}" stroke="${W}" stroke-width="1.5" transform="rotate(${(i-2)*26})"/>`)}</g></g>${p(`M${x-26} 150h52l-7 24h-38z`,R)}${t(x,192,w)}`).join('')]
+};
+
+/* id, 學校, 題目, 改寫摘要, 看圖說明, 補充 */
+const TH=[
+['water','找水、省水','水在火星不是結冰就是變成氣體。五組隊伍想辦法取得它、留住它，或乾脆不用它。',[
+['HG2','立志中學','在火星留住水','隊伍做了一個小模型，用水蒸氣碰上冰塊，重演火星的水循環。他們看到水在冰和氣體之間來回，幾乎不停在液態，所以基地得靠加壓或密封才留得住水。','冰直接化成蒸氣飄走，蒸氣遇冷又結成冰晶落回來。','隊伍以小蘇打加檸檬酸產生氣體。這個反應實際上會吸熱降溫，若要重做實驗可以量溫度確認。'],
+['HG12','文華高中','火星水一下子就蒸發，還能怎麼取？','把含冰的土加熱，讓水以蒸氣離開，再用風扇和冷凝片收成水滴。比較兩種模擬土後，砂質土透水快，取水效果比粉土好。','熱讓土裡的冰變成蒸氣，蒸氣碰到冷凝片就變回水滴。'],
+['UG17','東海大學','從火星上的滷水轉化成純水','火星地下可能有含高氯酸鹽的鹹水，不能直接喝。隊伍利用抽上地表時會因低壓沸騰的特性，把蒸氣收集起來，鹽就留在原地。','鹹水上升後沸騰，只有蒸氣走進管子，凝結成純水。'],
+['UG7','成功大學','星際移民的節水清潔','少了水要怎麼洗東西？隊伍比較噴氣、噴沙和噴乾冰，結果乾冰清得最乾淨。','乾冰讓髒污急速收縮，再瞬間變成氣體，把髒污頂開。'],
+['UG11','成功大學','火星上水資源有限，馬桶還是用水沖嗎？','這款馬桶用沙子代替水。隊伍模擬排泄物在火星的狀態，計算最少要多少沙才沖得走。','沙從水箱位置滑進馬桶，帶著東西一起往下流。']]],
+['grow','把植物養活','土有毒、光很弱、重力又小。這裡的作品分別處理其中一道難關。',[
+['HG4','立志中學','火星上沒有氧氣、沒有水，溫室真的能活？','一座密閉溫室，裡面維持一大氣壓和約 25°C，用 LED 補足光照，水則抽自地下冰並循環使用。植物行光合作用，慢慢累積氧氣。','LED 照亮植物，地下冰供水，氧氣泡泡逐漸變多。'],
+['HG5','左營高中／前鎮高中','火星土壤有毒，連馬鈴薯都泡爛，植物到底怎麼活？','隊伍提出用逆滲透的概念分離水中有害物質，再拿綠豆測試不同添加物。加碳酸鈣和硫的綠豆仍能長大，只是比純水慢；加了鐵和氧化鐵的，發芽後很快就死亡。','水分子擠過薄膜，紅色的有害物質被擋在左邊。','逆滲透的壓力要加在含鹽較多的那一側，圖中照這個原理畫。'],
+['HG10','文華高中','火星土壤有毒又缺水，那植物能靠「氣根」活下來嗎？','不用土，改把水霧噴在懸空的根上，噴霧時間交給 Arduino 控制。這樣很省水，但霧不均勻根會乾，通風差又會爛。','細霧往上飄，包住垂在空中的根。'],
+['UG16','東海大學','微重力植物生長研究','隊伍做出三軸旋轉裝置，讓植物感受不到固定的重力方向。結果根不再一路往下，而是向四周散開。','外框和內盒各轉各的，根朝不同方向長。'],
+['UG23','東海大學','火星藍光環境的綠色生機','隊伍在模擬的偏藍光線下種小白菜。和一般光線相比，葉色較深、植株較矮，加上黃色濾片後生長有改善。','左右同時長大，藍光下的那株較矮、顏色較深。','火星只有日落時太陽附近偏藍。白天的沙塵會吸收藍光，地面光線其實偏黃紅。']]],
+['body','吃飽、治病、護膚','補給船要飛好幾個月，食物和藥品最好能自己做。',[
+['HG6','東大附中','在火星上有慢性病如何慢性處方籤吃藥？藥物能自己慢慢釋放嗎？','用海藻酸鈉包住藥物，遇到鈣離子就凝成小球，讓藥慢慢放出來。隊伍以染料測釋放速度，也用抗癌藥 5-FU 測細胞存活率。目前小球在三小時內就會放出大量藥物，下一步想縮小到 200 奈米。','鈣離子把長鏈扣成網，藥物從縫隙往外擴散。'],
+['HG9','立志中學','在火星生物圈下脫掉太空衣曝曬太陽，皮膚會直接受傷？那怎麼保養？','隊伍調了一款舒緩乳液，原料來自可在基地種植的向日葵和蘆薈。先用刺激物讓皮膚泛紅再塗抹，泛紅指數比沒塗的低。','乳液抹過去，底下的泛紅慢慢退掉。'],
+['HG14','彰化高商／彰化藝高','太空包竟然能做成紗布？零浪費計畫','種完香菇的太空包通常會丟掉。隊伍把菌絲做成能貼在皮膚上的紗布，檢測顯示有助癒合，剩下的材料再拿去改良土壤。','同一包材料繞一圈：種菇、做紗布、養土。'],
+['HG15','東大附中','火星上的癌症救星？真菌蛋白的潛力','真菌蛋白長得快、營養高，佔用的資源比畜牧少，適合當火星主食。隊伍還發現，高濃度萃取物處理後，大腸癌細胞存活率只剩約 6%。','菌絲在培養槽裡分枝長滿，再做成替代肉。','真菌不能只靠二氧化碳生長，還需要糖或有機殘渣。細胞實驗的結果也不等於能治療癌症。'],
+['UG3','成功大學','火星烘焙坊','太空艙裡沒辦法靠熱空氣對流烤東西。這台烤箱用感應線圈讓模具本身發熱，食物貼著模具受熱，失重時也能用。','磁場讓模具發熱，麵團跟著膨起來。'],
+['UG20','東海大學','在火星上做麵包','酵母發酵到後段不需要氧氣，所以麵包機也許不必放在珍貴的有氧艙裡。隊伍在高二氧化碳和低溫條件下，觀察麵包會有什麼不同。','酵母放出氣泡，麵團越撐越大。']]],
+['build','就地蓋房子','從地球運水泥太貴。磚頭的原料得在火星上找。',[
+['HG13','大甲高中','馬鈴薯竟然可以協助蓋房子？','把模擬火星土和澱粉混成泥，用自製擠出管列印土磚。馬鈴薯澱粉最黏、成形最好，但泥裡只要藏著氣泡，乾燥時就會爆裂。','噴頭來回移動，一層層堆出土磚。'],
+['UG1','成功大學','建材就在火星上：就地取房','隊伍讓含矽和含鋁的原料在強鹼中反應，常溫下就會硬化。矽、氧、鋁彼此相連，形成堅固的立體網。','四面體一個接一個，靠共用的氧原子連起來。'],
+['UG14','東海大學','火星磚頭','沙子到處都有，極區冬季還可能出現高氯酸鹽滷水。隊伍比較不同的混合比例，再燒製成磚並測試強度。','沙和滷水混合成型，做好的磚一排排疊高。'],
+['UG15','東海大學','你敢住嗎？火星骨屋','資源極少時，遺骨能不能再利用？隊伍把骨粉和硫磺混合，加熱到約 160 度就能塑形成磚，不必用高溫燒製。','骨粉和硫磺一起加熱，硫熔化後把粉末黏住。'],
+['UG8','成功大學','火星運輸車輛的路面設計','重力小，輪胎壓地的力也小，煞車更容易打滑。隊伍想用火星當地材料，做出摩擦力較大的路面。','兩台車同時煞車，粗糙路面上的先停下來。']]],
+['dust','對付沙塵與紫外線','火星塵又細又帶靜電，紫外線也比地球強得多。',[
+['HG3','文華高中','火星沙塵一吹就停電？太陽能板要自己會清潔才活得下去！','相機拍下太陽能板，程式計算畫面的灰階比例來判斷髒不髒，太髒就派自走車過去。鏡頭全黑或斷線時，系統也會發出警報。','沙塵漸漸蓋住面板，小車收到指令後過去清掉。'],
+['HG8','中興高中','火星沙塵暴一年四季都在吹，那太陽能板到底能放哪？','隊伍用沙塵暴資料庫訓練預測模型，AUC 達 0.94。南緯 40–50 度一帶最常起風暴，北緯 10–20 度、經度 220–240 度最平靜，適合架設太陽能板。','漩渦是風暴熱區，閃爍的面板是建議位置。'],
+['HG11','文華高中','智慧窗簾：臭氧層稀薄的火星我們如何因應紫外線','感測器量到紫外線太強，馬達就把窗簾放下，螢幕同時顯示數值。白、紅、藍三色遮光紙中，紅色效果最好。','右邊的紫外線指數上升，窗簾跟著降下。'],
+['UG6','成功大學','火星沙塵的挑戰','隊伍整理沙塵對火星鐵路的威脅：細小的顆粒會磨損機械、破壞絕緣，也會干擾感測器，還因靜電和磁性特別容易堆積。','列車來回行駛，沙塵不斷落在軌道上。'],
+['UG9','成功大學','火星神盾塗層','隊伍測試能替機器擋紫外線的塗層。氧化鐵和高嶺土都有效，氧化鐵在火星又容易取得，但它也擋掉不少可見光。','紫光碰到塗層就折返，黃色的可見光只有一部分穿過。'],
+['UG22','東海大學','火星專用抗塵塗層','火星上不一定有人能幫忙擦鏡頭。隊伍以氧化鈦為主要成分做塗層，讓灰塵不容易附著、自己脫落。','灰塵落在斜面上，留不住就滑下去。'],
+['UG21','東海大學','火星上的風扇設計','導流、散熱和除塵都需要風扇，但火星大氣的密度、溫度和黏滯性都不同。隊伍依照這些參數重新設計扇葉。','扇葉轉得很快，能推動的氣體卻很稀疏。']]],
+['machine','飛行、通訊與機器','東西要送到、訊號要連上，機器還得在極端溫差下工作。',[
+['HG7','興大附中','火星離地球 2.5 億公里，那訊號怎麼不斷線？','HELIOS 是一組低軌通訊衛星的構想，六條軌道各有六顆，覆蓋範圍互相重疊。衛星配備大面積太陽能板、抗輻射外殼和機載 AI。','36 顆衛星輪流飛過，總有幾顆在頭頂上。'],
+['UG2','成功大學','空投版不倒翁','空投的物資落地後常常翻倒。隊伍用上「岡布茨」這種特殊形狀的物體，外面再包一層多面體外殼。外殼打開後，裡面的艙體不靠馬達也能自己翻正。','著地後彈跳、搖晃，最後箭頭朝上。','一般不倒翁靠底部加重。岡布茨的重量分布均勻，只靠形狀就只有一個穩定姿勢，所以放成其他角度都會滾回來。'],
+['UG5','成功大學','火星就地取材的火箭燃料','回程燃料若能在火星製造，就不必全程從地球帶去。隊伍研究用火星可取得的鹽類當氧化劑，目前在分析燃燒曲線，之後才測推力。','火星上的鹽類送進火箭，提供燃燒需要的氧。'],
+['UG10','成功大學','火星上的降落傘設計','火星空氣稀薄，傘的形狀更重要。隊伍計算阻力和重力的平衡並做實驗，發現淺傘產生的阻力較大。','兩頂傘同時下降，淺而寬的那頂比較慢。'],
+['UG12','成功大學','冰爪探測者','這台機器人能依地形升降，腳底裝了冰爪，站穩後用三軸機械手臂鑽孔採樣。地球的冰川也用得上。','冰爪抓住冰面，鑽頭一下一下往下取樣。'],
+['UG13','成功大學','火星冷卻裝置','熱管裡的液體吸熱變成蒸氣，到冷的一端放熱後再流回來，熱就只往一個方向走。隊伍認為火星適合用異丁烷 R600a，可以做成不太耗電的冰箱。','橘色蒸氣往上帶走熱，藍色液滴沿管壁流回。']]],
+['life','在火星過日子','活下來之後，還想聽演唱會、健身、打棒球，也得決定怎麼分配資源。',[
+['HG1','立志中學','在火星辦演唱會？氧氣、溫度、聲音都不給面子，怎麼辦到？','隊伍設計一座密閉圓頂，灌入八成氮氣、兩成氧氣讓聲音正常傳播。藻類負責供氧，電力和暖氣來自太陽能與地熱，外殼再用泡棉吸音。','聲波在圓頂裡一圈圈散開，藻類管持續冒出氧氣。'],
+['UG4','成功大學','火星上使用的健身器材設計','火星重力約是地球的三分之一，同樣的槓片舉起來輕很多。與其多帶三倍重量，隊伍改用不受重力影響的氣壓當阻力，並比較鋁合金、鈦合金和不鏽鋼哪種適合做結構。','兩人出一樣的力，火星那邊要掛約三倍槓片。'],
+['UG18','東海大學','在火星上大家都是大谷翔平？','變化球靠旋轉的球推開空氣才會轉彎，火星空氣太少，效果大減。隊伍做了表面有洞、裡面藏鋼珠的空心球，讓球路重新飄起來。','藍球在地球轉彎落下，白球在火星飛得又直又遠。'],
+['UG19','東海大學','火星生存與社會秩序模擬計畫','資源有限的殖民地該怎麼運作？隊伍設計角色扮演遊戲，讓玩家分別體驗社會主義與資本主義制度，看看各自會遇到什麼難題。','兩種分配方式放上同一座蹺蹺板，不停尋找平衡。']]]
+];
+const TEAM={
+HG1:'吳愷芸、潘佩妤、黃圓筑、潘依伶',
+HG2:'蔡歆婷、周紜瑩、曾映宣',
+HG3:'梁辰涵、許瑄宸、陳宥妤、張加慧、張勝鈞',
+HG4:'林庭雅、施育湞、許心淇',
+HG5:'楊昀恩、吳翌誠、蔡珮琪、陳巧芸',
+HG6:'曾悅寧、林依娜、姚唯靚',
+HG7:'朱芳萱、賴可騰、陳宇恩、蕭意苓、梁凱捷',
+HG8:'林冠廷、陳亮吟、洪鈺婷',
+HG9:'曾立揚、王尹暄、古妮可、梁妍竹、李淮婕',
+HG10:'柯沅輔、湯子瓏、施程勝、林鼎弘、傅宥辰',
+HG11:'林佑星、陳昌禾、何宇浩、林永侒、張元瀚',
+HG12:'孟楷鈞、王信扉、梁壹閎、鄭其燿、范綱逸',
+HG13:'紀淳譯、陳雨妡、紀淳祐',
+HG14:'許絜甯、陳亭妤、李慈耘',
+HG15:'王若卉、蔡沛辰、陳伊宣、馬宇陞',
+UG1:'黃維丞、戴子皓、許晉偉',
+UG2:'楊承翰、甄亮譽、范仕晴、許哲瑜',
+UG3:'柯棨碩、張維彧、宋苡竹、許少齊',
+UG4:'張育嘉、王德康、陳霈恩、張鈞杰',
+UG5:'游鈞閎、李睿渝、林鈺儒、陳楷麒',
+UG6:'陳昀浚、白珈樺、呂依澄、陳育成',
+UG7:'劉隆恩、陳秉森、許庭睿、劉世智',
+UG8:'張家曦、陳泓瑋、邱硯廷、曾麒安',
+UG9:'謝宜庭、郭羽宸、鄭丞佑、鍾友馨',
+UG10:'趙逸安、周隆宇、余睿紘、簡宏宇',
+UG11:'陳品誠、林浩宇、張允燁、沈新達',
+UG12:'湯詠茹、李昀融、劉宇航、呂學旻',
+UG13:'張子濬、施昆任、楊竣羽、陳柏翰',
+UG14:'江亞益、陳思穎、林安泰',
+UG15:'鄭安格、游世安、方瑀鈞、施宜君',
+UG16:'莊以仟、李士宏、郭宇杰',
+UG17:'曾安榕、劉恩齊、林奕宸、張薰云',
+UG18:'林軒廷、林逸宸、黃禹程',
+UG19:'翁聖傑、林子楹、林秉軒、張宇亨',
+UG20:'白承翰、洪郁恩、王昱棠、劉晏萍',
+UG21:'俞廷諺、李愷恩、王郁景',
+UG22:'陳立衡、吳柏儒、王鈺閎、闕彥綸、林均炫',
+UG23:'游堯堃、黃與桐、周彥均'
+};
+/* 每組已有的照片編號；加新照片時在這裡補上 */
+const PICS={HG1:[1],HG2:[1],HG3:[1],HG4:[1],HG5:[1],HG6:[1],HG7:[1],HG8:[1],HG9:[1],HG10:[1],HG11:[1],HG12:[1],HG13:[1],HG14:[1],HG15:[1],UG1:[1],UG2:[1],UG3:[1],UG4:[1],UG5:[1],UG6:[1],UG7:[1],UG8:[1],UG9:[1],UG10:[1],UG11:[1],UG12:[1],UG13:[1],UG14:[1],UG15:[1],UG16:[1],UG17:[1],UG18:[1],UG19:[1],UG20:[1],UG21:[1],UG22:[1],UG23:[1]};
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
+$('nav').innerHTML=TH.map(h=>`<a href="#${h[0]}">${h[1]}</a>`).join('');
+$('main').innerHTML=TH.map(h=>`<section id="${h[0]}"><div class="in"><h2>${h[1]}</h2><p class="lead">${h[2]}</p><div class="grid">${h[3].map(([id,sc,ti,su,lo,no])=>`<article class="scene" data-id="${id}"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${lo}">${r(0,0,320,200,SC[id][0])}${SC[id][1]()}</svg><div class="tx"><p class="who">${sc}</p><h3>${ti}</h3><p class="team">隊員：${TEAM[id]}</p><p>${su}</p><p class="look">看圖：${lo}</p>${no?`<p class="note">小補充：${no}</p>`:''}${PICS[id]?`<div class="pics">${PICS[id].map((k,i)=>`<button type="button" data-p="photos/${id.toLowerCase()}-${k}.jpg" data-t="${ti}" aria-label="放大照片 ${i+1}：${ti}"><img src="photos/${id.toLowerCase()}-${k}.jpg" alt="${sc}隊伍在科展現場的照片 ${i+1}" loading="lazy" width="1400" height="787"></button>`).join('')}</div>`:''}${PICS[id]?.includes(1)?'':`<a class="ph" href="https://missionmars.thu.edu.tw/thu_missionmars/files/users/2/${id}-1.JPG" aria-label="看現場照片：${ti}">看現場照片</a>`}</div></article>`).join('')}</div></div></section>`).join('');
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const run=(a,on)=>{a.classList.toggle('run',on);const v=a.querySelector('svg');on&&!still?v.unpauseAnimations():v.pauseAnimations()};
+const seen=new IntersectionObserver(es=>es.forEach(e=>run(e.target,e.isIntersecting)),{rootMargin:'60px'});
+const motion=()=>{document.body.classList.toggle('still',still);all('.scene').forEach(a=>run(a,a.classList.contains('run')))};
+all('.scene').forEach(a=>{const v=a.querySelector('svg');v.setCurrentTime(1.4);seen.observe(a)});
+const show=()=>{const q=$('q').value.trim().toLowerCase();let k=0;
+ all('section').forEach(x=>{const v=[...x.querySelectorAll('article')].filter(a=>{const y=a.textContent.toLowerCase().includes(q);a.hidden=!y;a.style.display=y?'':'none';a.classList.remove('w2','w3');return y});
+  const m=v.length;x.hidden=!m;k+=m;if(m%2)v[0].classList.add('w2');v.slice(m%3===2?-2:m%3===1?-4:m).forEach(a=>a.classList.add('w3'))});
+ $('count').textContent=k+' 件作品';$('none').hidden=k>0};
+$('q').addEventListener('input',show);
+$('main').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;$('big-i').src=b.dataset.p;$('big-i').alt=b.querySelector('img').alt;$('big-t').textContent=b.dataset.t;$('big').showModal()});
+$('big-x').addEventListener('click',()=>$('big').close());$('big').addEventListener('click',e=>{if(e.target===$('big'))$('big').close()});
+show();motion();
+}
+</script></body></html>
